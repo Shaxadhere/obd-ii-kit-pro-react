@@ -1,0 +1,56 @@
+{
+  "name": "obd-ii-kit-pro-react",
+  "version": "1.0.0",
+  "description": "Developer-friendly React Native hooks for OBD-II Bluetooth and Socket adapters. Zero hex codes — just describe what you want.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "simulator",
+    "bin"
+  ],
+  "bin": {
+    "obd-simulator": "bin/simulator.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "type-check": "tsc --noEmit",
+    "simulator": "node simulator/server.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "obd",
+    "obd2",
+    "obd-ii",
+    "react-native",
+    "bluetooth",
+    "car",
+    "automotive",
+    "hook",
+    "elm327"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "@types/react": "^18.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-native": ">=0.70.0",
+    "react-native-bluetooth-classic": ">=1.60.0",
+    "react-native-tcp-socket": ">=6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react-native-bluetooth-classic": {
+      "optional": true
+    },
+    "react-native-tcp-socket": {
+      "optional": true
+    }
+  }
+}
